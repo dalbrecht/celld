@@ -71,6 +71,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: celld-${{ matrix.target }}
+          retention-days: 3
           path: out/celld-${{ matrix.target }}.gz
           if-no-files-found: error
 
